@@ -74,6 +74,7 @@ Hardware: Snapmaker U1, eSUN TPE 83A on T1, 2026-12-11. The push capacity tests 
 | No spool drag (spool unwound by hand), 100 mm extrusion, no assist | Odometer counts per 20 mm: 4, 6, 7, 6, 6 |
 | Spool drag, 100 mm extrusion, no assist | Spool turns in jerks. Odometer counts per 20 mm: 1, 1, 10, 8, 5 |
 | Spool drag, 100 mm extrusion, assist 0.6 / 0.2 s every 4 mm | Feeder turns the spool on every push, filament meanders in the tube on a push and springs back on release |
+| 3DBenchy print from the spool, assist 0.6 / 0.2 s every 4 mm | 64 of 240 layers, 1972 mm extrusion, 474 pushes, 0 failed releases, no tangle pause. Stopped by hand at layer 64 for a nozzle clog. The file used 2 mm retraction at 40 mm/s. |
 
 ## Limits
 
