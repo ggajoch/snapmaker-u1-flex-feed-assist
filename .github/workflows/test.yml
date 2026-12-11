@@ -1,0 +1,16 @@
+name: test
+on: [push, pull_request]
+jobs:
+  self-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Snapmaker/u1-klipper
+          path: u1-klipper
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -I -B tests/test_flex_feed_assist.py u1-klipper/klippy/extras
+      - run: sh -n install.sh
