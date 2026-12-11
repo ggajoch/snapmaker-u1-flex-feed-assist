@@ -31,6 +31,7 @@ get flex_feed_assist.py "$DIR/flex_feed_assist.py"
 [ -f "$DIR/flex_feed_assist.cfg" ] || get flex_feed_assist.cfg "$DIR/flex_feed_assist.cfg"  # keep user settings
 get flex_feed_assist_include.cfg "$INC"
 chown -R lava:lava "$DIR" "$INC"
+chmod 644 "$DIR"/flex_feed_assist.* "$INC"  # root umask on the U1 is 077
 
 ln -sf "$DIR/flex_feed_assist.py" "$EXTRAS/flex_feed_assist.py"
 ln -sf "$DIR/flex_feed_assist.cfg" "$EXTRAS/flex_feed_assist.cfg"
