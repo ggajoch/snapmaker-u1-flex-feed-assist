@@ -76,7 +76,7 @@ Hardware: Snapmaker U1, eSUN TPE 83A on T1, 2026-12-11 and 2026-12-12. The push 
 | Spool drag, 100 mm extrusion, assist 0.6 / 0.2 s every 4 mm | Feeder turns the spool on every push, filament meanders in the tube on a push and springs back on release |
 | 3DBenchy print from the spool, assist 0.6 / 0.2 s every 4 mm | 64 of 240 layers, 1972 mm extrusion, 474 pushes, 0 failed releases, no tangle pause. Stopped by hand at layer 64 for a nozzle clog. The file used 2 mm retraction at 40 mm/s. |
 | 3DBenchy, 225 °C, retraction 1.5 mm at 25 mm/s, max volumetric speed 3.2 mm³/s | 33 of 240 layers, 179 pushes, 0 failed releases. Stopped by hand: the filament buckled out between the extruder gears and the hotend. The file ran 95-98% of the extrusion time at the 3.2 mm³/s cap. |
-| 3DBenchy, 230 °C, retraction 1.5 mm at 25 mm/s, deretraction 15 mm/s, max volumetric speed 2.5 mm³/s | Complete: 240 layers, 80 min, 3926 mm of filament, 953 pushes, 0 failed releases, no tangle pause |
+| 3DBenchy, 230 °C, retraction 1.5 mm at 25 mm/s, deretraction 15 mm/s, max volumetric speed 2.5 mm³/s | Complete: 240 layers, 80 min, 3926 mm of filament, 953 pushes, 0 failed releases, no tangle pause. Almost no stringing. The overhangs sagged. |
 
 ## Slicer settings for eSUN TPE 83A
 
