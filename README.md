@@ -63,7 +63,7 @@ The module leaves a toolhead alone while stock feeder code uses its motor or whi
 
 ## Test results
 
-Hardware: Snapmaker U1, eSUN TPE 83A on T1, 2026-12-11. The push capacity tests ran with a cold nozzle, the extrusion tests at 230 °C.
+Hardware: Snapmaker U1, eSUN TPE 83A on T1, 2026-12-11 and 2026-12-12. The push capacity tests ran with a cold nozzle, the extrusion tests at 230 °C.
 
 | Test | Result |
 |---|---|
@@ -75,6 +75,24 @@ Hardware: Snapmaker U1, eSUN TPE 83A on T1, 2026-12-11. The push capacity tests 
 | Spool drag, 100 mm extrusion, no assist | Spool turns in jerks. Odometer counts per 20 mm: 1, 1, 10, 8, 5 |
 | Spool drag, 100 mm extrusion, assist 0.6 / 0.2 s every 4 mm | Feeder turns the spool on every push, filament meanders in the tube on a push and springs back on release |
 | 3DBenchy print from the spool, assist 0.6 / 0.2 s every 4 mm | 64 of 240 layers, 1972 mm extrusion, 474 pushes, 0 failed releases, no tangle pause. Stopped by hand at layer 64 for a nozzle clog. The file used 2 mm retraction at 40 mm/s. |
+| 3DBenchy, 225 °C, retraction 1.5 mm at 25 mm/s, max volumetric speed 3.2 mm³/s | 33 of 240 layers, 179 pushes, 0 failed releases. Stopped by hand: the filament buckled out between the extruder gears and the hotend. The file ran 95-98% of the extrusion time at the 3.2 mm³/s cap. |
+| 3DBenchy, 230 °C, retraction 1.5 mm at 25 mm/s, deretraction 15 mm/s, max volumetric speed 2.5 mm³/s | Complete: 240 layers, 80 min, 3926 mm of filament, 953 pushes, 0 failed releases, no tangle pause |
+
+## Slicer settings for eSUN TPE 83A
+
+The complete 3DBenchy print used these filament settings in Snapmaker Orca, 0.4 mm nozzle, process `0.20mm Standard @Snapmaker U1 (0.4 nozzle)`:
+
+| Setting | Value |
+|---|---|
+| Nozzle temperature | 230 °C |
+| Max volumetric speed | 2.5 mm³/s |
+| Flow ratio | 1.045 |
+| Retraction length | 1.5 mm |
+| Retraction speed | 25 mm/s |
+| Deretraction speed | 15 mm/s |
+| Travel distance threshold | 3 mm |
+
+Two failed prints narrowed these down. Retraction of 2 mm at 40 mm/s clogged the nozzle on the small cabin features. At 225 °C and 3.2 mm³/s the extruder pushed the filament out sideways below its gears.
 
 ## Limits
 
